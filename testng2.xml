@@ -10,6 +10,7 @@
   <classes>
     
       <class name="testCases.TC001_AddRemoveElements"/>
+      <class name="testCases.TC002_BasicAuthorization"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

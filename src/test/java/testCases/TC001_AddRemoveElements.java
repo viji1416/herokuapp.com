@@ -20,5 +20,6 @@ public class TC001_AddRemoveElements extends BaseClass {
 		AddRemoveElements ad=new AddRemoveElements(driver);
 		ad.clickAddButton();
 		ad.clickDeleteButton();
+		driver.navigate().back();
 	}
 }
