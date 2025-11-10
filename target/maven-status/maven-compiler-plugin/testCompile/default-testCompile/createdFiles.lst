@@ -1,0 +1,6 @@
+testCases\BaseClass.class
+PageObjects\HomePage.class
+testCases\TC001_AddRemoveElements.class
+PageObjects\BasePage.class
+extentListener\ExtentReportManager.class
+PageObjects\AddRemoveElements.class
