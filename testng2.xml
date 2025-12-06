@@ -9,8 +9,20 @@
   <test thread-count="5" name="Test">
   <classes>
     
-      <class name="testCases.TC001_AddRemoveElements"/>
+    <!--   <class name="testCases.TC001_AddRemoveElements"/>
       <class name="testCases.TC002_BasicAuthorization"/>
+      <class name="testCases.TC003_BrokenImage"/> 
+      <class name="testCases.TC004_CheckBoxes"/>
+      <class name="testCases.TC005_ContextMenu"/>
+       <class name="testCases.TC006_DragAndDrop"/>
+       <class name="testCases.TC_007_DropDown"/>
+       <class name="testCases.TC008_DynamicContent"/>
+       <class name="testCases.TC009_FileDownload"/>
+       <class name="testCases.TC010_FileUpload"/>
+       <class name="testCases.TC011_Login"/>-->
+       <class name="testCases.TC012_Frames"/>
+       
+      
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

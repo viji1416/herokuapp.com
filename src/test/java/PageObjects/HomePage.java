@@ -16,6 +16,8 @@ public class HomePage extends BasePage {
 	@FindBy (xpath="//a[normalize-space()='Add/Remove Elements']")
 	WebElement addElement;
 	
+	
+	
 	public void clickAddRemoveElemnet()
 	{
 		addElement.click();

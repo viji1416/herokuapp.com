@@ -1,31 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-10T19:13:44 IST" name="Suite" finished-at="2025-11-10T19:14:08 IST" duration-ms="23511">
+  <suite started-at="2025-12-02T16:28:17 IST" name="Suite" finished-at="2025-12-02T16:28:25 IST" duration-ms="8531">
     <groups>
     </groups>
-    <test started-at="2025-11-10T19:13:44 IST" name="Test" finished-at="2025-11-10T19:14:08 IST" duration-ms="23511">
-      <class name="testCases.TC002_BasicAuthorization">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC002_BasicAuthorization@5c90e579]" started-at="2025-11-10T19:13:54 IST" name="setup" finished-at="2025-11-10T19:14:07 IST" duration-ms="13454" status="PASS">
+    <test started-at="2025-12-02T16:28:17 IST" name="Test" finished-at="2025-12-02T16:28:25 IST" duration-ms="8531">
+      <class name="testCases.TC012_Frames">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC012_Frames@38102d01]" started-at="2025-12-02T16:28:17 IST" name="setup" finished-at="2025-12-02T16:28:23 IST" duration-ms="5972" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="authorization()[pri:0, instance:testCases.TC002_BasicAuthorization@5c90e579]" started-at="2025-11-10T19:14:07 IST" name="authorization" finished-at="2025-11-10T19:14:08 IST" duration-ms="546" status="PASS">
+        <test-method signature="frame()[pri:0, instance:testCases.TC012_Frames@38102d01]" started-at="2025-12-02T16:28:23 IST" name="frame" finished-at="2025-12-02T16:28:25 IST" duration-ms="2229" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- authorization -->
-      </class> <!-- testCases.TC002_BasicAuthorization -->
-      <class name="testCases.TC001_AddRemoveElements">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC001_AddRemoveElements@38102d01]" started-at="2025-11-10T19:13:45 IST" name="setup" finished-at="2025-11-10T19:13:53 IST" duration-ms="8286" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="linkPage()[pri:0, instance:testCases.TC001_AddRemoveElements@38102d01]" started-at="2025-11-10T19:13:53 IST" name="linkPage" finished-at="2025-11-10T19:13:54 IST" duration-ms="926" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- linkPage -->
-      </class> <!-- testCases.TC001_AddRemoveElements -->
+        </test-method> <!-- frame -->
+      </class> <!-- testCases.TC012_Frames -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

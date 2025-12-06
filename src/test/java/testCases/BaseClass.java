@@ -10,6 +10,8 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.BeforeClass;
 
 public class BaseClass {
@@ -17,6 +19,9 @@ public class BaseClass {
 	public WebDriver driver;
 	public Properties p;
 	public Logger logger;
+	public WebDriverWait wait;
+	
+	
 	
 	@BeforeClass
 	public void setup() throws IOException
@@ -27,7 +32,9 @@ public class BaseClass {
 		
 		logger =LogManager.getLogger(this.getClass());
 		
-		driver=new ChromeDriver();
+		
+		ChromeOptions options =new ChromeOptions();
+		driver=new ChromeDriver(options);
 		driver.manage().deleteAllCookies();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		
